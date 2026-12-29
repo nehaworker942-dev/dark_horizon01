@@ -1,9 +1,21 @@
-<!DOCTYPE html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtag/js?id=AW-18600444624"></script>
+<!DOCTYPE html><html lang="en"><head><!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18392501193"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'AW-18600444624');
+  gtag('config', 'AW-18392501193');
+ 
+  // WhatsApp click conversion
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('a[href*="wa.me"]')) {
+      gtag('event', 'conversion', {
+        send_to: 'AW-18392501193/VOSTCLuj3NcdEMmXncJE',
+        value: 1.0,
+        currency: 'INR'
+      });
+    }
+  }, true);
 </script><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Dark Horizon | Best Detective Agency in India | Confidential Investigation</title><meta name="description" content="India's trusted private detective agency. Pre-matrimonial, corporate, background checks &amp; more. 100% confidential. WhatsApp: 8739885246"><link rel="stylesheet" href="style.css"></head><body>
 <header><div class="wrap nav"><a class="logo" href="index.html">🔍Dark Horizon</a><nav id="menu"><a href="about.html">About Us</a><a href="index.html#services">Services</a><a href="index.html#testimonials">Reviews</a><a href="contact.html">Contact Us</a><a class="btn sm" href="https://wa.me/918739885246?text=Hi%2C%20I%20need%20a%20confidential%20consultation.">ENQUIRY NOW</a></nav><button id="tg" aria-label="Menu">☰</button></div></header>
 <section class="hero"><div class="wrap"><h1>Dark Horizon</h1><p>A reputed and the best detective agency in India | Our professional private investigators handle a wide range of cases from private to corporate investigations</p><a class="btn ghost" href="#about">Read More... →</a> <a class="btn" href="https://wa.me/918739885246?text=Hi%2C%20I%20need%20a%20confidential%20consultation%20regarding%20investigation%20services.">WhatsApp Now</a></div></section>
